@@ -1,0 +1,20 @@
+
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Inter,system-ui,Arial,sans-serif;color:#1f2937;background:linear-gradient(135deg,#fff7ed,#f3e8ff,#fff)}
+.page{min-height:100vh;width:min(1120px,94%);margin:auto;display:flex;align-items:center;justify-content:center;padding:35px 0}
+.card{width:100%;display:grid;grid-template-columns:1fr 440px;gap:28px;background:rgba(255,255,255,.94);padding:34px;border-radius:32px;box-shadow:0 24px 80px rgba(124,58,237,.18);border:1px solid rgba(124,58,237,.12)}
+.left{position:relative}.admin-link{position:absolute;right:0;top:0;width:auto;padding:10px 14px;background:#111827}
+.tag{display:inline-block;padding:8px 14px;border-radius:999px;background:#ede9fe;color:#6d28d9;font-weight:900;text-transform:uppercase;font-size:13px;letter-spacing:.06em}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.04em;margin:16px 0}.desc{font-size:18px;line-height:1.7;color:#4b5563}
+.amount{margin-top:28px;width:fit-content;padding:22px 28px;border-radius:24px;background:linear-gradient(135deg,#7c3aed,#db2777);color:white;box-shadow:0 18px 42px rgba(124,58,237,.28)}
+.amount span,.amount small{display:block;opacity:.9}.amount strong{display:block;font-size:42px;line-height:1.1}
+form,.payment-card,.success-card,.panel{background:white;padding:28px;border-radius:26px;box-shadow:0 16px 40px rgba(17,24,39,.08)}
+.payment-card,.success-card{width:min(680px,100%);text-align:center;padding:38px}.panel{width:100%}
+label{display:block;margin-bottom:16px;font-weight:800;text-align:left}
+input,textarea{width:100%;margin-top:8px;padding:15px 16px;border:1px solid #e5e7eb;border-radius:16px;background:#fafafa;font:inherit;outline:none}
+input:focus,textarea:focus{border-color:#7c3aed;box-shadow:0 0 0 4px rgba(124,58,237,.12);background:white}small{display:block;color:#dc2626;margin-top:6px}
+button,.btn{width:100%;border:none;padding:16px 20px;border-radius:18px;background:linear-gradient(135deg,#7c3aed,#db2777);color:white;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 14px 30px rgba(124,58,237,.28);margin-top:12px;text-decoration:none;display:block;text-align:center}
+.whatsapp{background:#16a34a;box-shadow:0 14px 30px rgba(22,163,74,.22)}.dark{background:#111827}.light{background:#f5f3ff;color:#6d28d9;box-shadow:none}.danger{background:#dc2626}
+.qrbox{background:#f9fafb;border-radius:22px;padding:20px;margin:20px 0}.qrbox img{width:230px;max-width:100%}.info{margin:22px 0;text-align:left;background:#f9fafb;border-radius:20px;padding:20px}.info p{margin:10px 0}
+.warn{font-size:13px;color:#b45309;line-height:1.5}.check{width:84px;height:84px;border-radius:50%;background:#16a34a;color:white;display:grid;place-items:center;margin:0 auto 18px;font-size:44px;font-weight:900}
+.topbar{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{width:auto;padding:12px 14px;margin:0}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;margin-top:18px}th,td{text-align:left;border-bottom:1px solid #e5e7eb;padding:12px;white-space:nowrap}th{background:#f9fafb}
+@media(max-width:850px){.card{grid-template-columns:1fr;padding:22px}.payment-card,.success-card{padding:24px}.topbar{display:block}.actions button{width:100%;margin-top:8px}.admin-link{position:static;margin-bottom:14px}}
